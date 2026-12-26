@@ -4,8 +4,8 @@
 
 نموذج عملي (PoC / Demo) مبني على n8n ومقسوم لملفين:
 
--  Docs - Vector Uploader.json`: يراقب مجلد Google Drive (`YOUR_GOOGLE_DRIVE_FOLDER_ID`) ويخزّن النصوص في Supabase (`documents`) عبر Cohere (`embed-multilingual-v3.0`).
-- RAG AI Agent.json`: مساعد دعم عملاء TechServe بذاكرة محادثة (`Simple Memory`) وأداة `match_documents` عبر OpenRouter (`nvidia/nemotron-3-ultra-550b-a55b:free`).
+- `Docs - Vector Uploader.json`: يراقب مجلد Google Drive (`YOUR_GOOGLE_DRIVE_FOLDER_ID`)، يستخرج نصوص PDF ويقسّمها (`chunkSize: 200`, `chunkOverlap: 20`)، ويخزّنها في Supabase (`documents`) عبر Cohere (`embed-multilingual-v3.0`).
+- `RAG AI Agent.json`: مساعد دعم عملاء TechServe بذاكرة محادثة (`Simple Memory` بحد 3 رسائل) وأداة `match_documents` (`Top K = 2`) عبر OpenRouter (`nvidia/nemotron-3-ultra-550b-a55b:free`).
 
 ## Screenshots
 
